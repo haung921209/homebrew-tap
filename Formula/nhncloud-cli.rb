@@ -1,8 +1,8 @@
 class NhncloudCli < Formula
   desc "Command line interface for NHN Cloud services"
   homepage "https://github.com/haung921209/nhn-cloud-cli"
-  url "https://github.com/haung921209/nhn-cloud-cli/archive/refs/tags/v0.12.1.tar.gz"
-  sha256 "b1941dd12d08fecb4e10239f0a64acd814a95775ec5a3cd512fac27ade3cfd7e"
+  url "https://github.com/haung921209/nhn-cloud-cli/archive/refs/tags/v0.12.2.tar.gz"
+  sha256 "dc3a13c3785f833beb8fbf4fdfe3aff4db847a86b5a5b44c2b849ac59c5103dc"
   license "Apache-2.0"
 
   depends_on "go" => :build
